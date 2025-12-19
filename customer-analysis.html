@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Segmentation Analysis Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #f5f5f5;
+        }
+        
+        .report-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            color: #555;
+            margin-bottom: 1rem;
+        }
+        
+        .back-link {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 2rem;
+        }
+        
+        .back-link:hover {
+            background-color: #2980b9;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+        
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="report-container">
+        <a href="project.html" class="back-link">← Back to Projects</a>
+        
+        <h1>Customer Segmentation Analysis Report</h1>
+        
+        <h2>Executive Summary</h2>
+        <p>
+            This analysis employed k-means clustering methodology to segment customers based on 
+            purchasing behavior and demographic characteristics. The study identified three distinct 
+            customer segments that exhibit unique patterns in annual income and spending behavior.
+        </p>
+        
+        <h2>Data Overview</h2>
+        <p>
+            The analysis was conducted on a dataset containing 200 customer records with the following 
+            key attributes: customer ID, gender, age, annual income, and spending score (ranging from 
+            1-100). The spending score represents a customer's purchasing frequency and transaction value.
+        </p>
+        
+        <h2>Methodology</h2>
+        <p>
+            We applied k-means clustering algorithm with the following steps:
+        </p>
+        <ul>
+            <li>Data preprocessing and standardization of numerical features</li>
+            <li>Determination of optimal cluster number using elbow method</li>
+            <li>Implementation of k-means algorithm with k=3</li>
+            <li>Validation using silhouette coefficient analysis</li>
+            <li>Interpretation and profiling of identified segments</li>
+        </ul>
+        
+        <h2>Segment Profiles</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Segment</th>
+                    <th>Size</th>
+                    <th>Avg Income</th>
+                    <th>Avg Spending Score</th>
+                    <th>Characteristics</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>High Value</td>
+                    <td>50 (25%)</td>
+                    <td>$80,000</td>
+                    <td>77.5</td>
+                    <td>High income, high spending</td>
+                </tr>
+                <tr>
+                    <td>Moderate</td>
+                    <td>80 (40%)</td>
+                    <td>$55,000</td>
+                    <td>50.2</td>
+                    <td>Moderate income and spending</td>
+                </tr>
+                <tr>
+                    <td>Budget-Conscious</td>
+                    <td>70 (35%)</td>
+                    <td>$40,000</td>
+                    <td>27.8</td>
+                    <td>Lower spending, price-sensitive</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h2>Key Findings</h2>
+        <p>
+            The segmentation revealed three clearly separated customer groups with distinct behavioral 
+            patterns. The High Value segment, though smallest in size, represents the most profitable 
+            customer base with both elevated income levels and spending scores. The Moderate segment 
+            comprises the largest portion of customers and shows potential for growth through targeted 
+            engagement strategies. The Budget-Conscious segment demonstrates price sensitivity despite 
+            varying income levels, suggesting the need for value-focused marketing approaches.
+        </p>
+        
+        <h2>Business Recommendations</h2>
+        <p>
+            Based on these findings, we recommend implementing segment-specific marketing strategies:
+        </p>
+        <ul>
+            <li><strong>High Value Customers:</strong> Develop premium loyalty programs and exclusive offerings</li>
+            <li><strong>Moderate Customers:</strong> Focus on upselling and cross-selling opportunities</li>
+            <li><strong>Budget-Conscious:</strong> Emphasize value propositions and competitive pricing</li>
+        </ul>
+        
+        <h2>Conclusion</h2>
+        <p>
+            This segmentation analysis provides actionable insights for developing targeted marketing 
+            strategies and improving customer relationship management. By understanding the unique 
+            characteristics of each segment, businesses can allocate resources more efficiently and 
+            enhance customer satisfaction through personalized experiences.
+        </p>
+        
+        <a href="dashboard.html" class="back-link" style="background-color: #27ae60; margin-top: 2rem;">
+            View Interactive Dashboard →
+        </a>
+    </div>
+</body>
+</html>
